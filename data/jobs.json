@@ -1,31 +1,31 @@
 {
-  "lastUpdated": "2026-12-04T22:15:56.562Z",
+  "lastUpdated": "2026-12-05T22:06:06.435Z",
   "companies": [
     {
       "title": "Data Analytics Engineer II",
       "company": "Pinterest",
       "location": "San Francisco, CA, US; Remote, US",
-      "level": "mid",
+      "level": "entry",
       "fit_score": 82,
-      "why_fit": "Direct match: remote data analytics, SQL/Python expertise, culture-forward platform, proven work-life balance.",
+      "why_fit": "Direct match: remote data analytics, SQL/Python skills, aligns with tech-forward culture brand.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8213988",
       "source": "Pinterest Greenhouse",
       "posted_date": "2026-11-23",
       "id": "dataanalyticsengineerii|pinterest",
-      "fetched_at": "2026-12-04T22:15:56.562Z"
+      "fetched_at": "2026-12-05T22:06:06.435Z"
     },
     {
       "title": "Business Development, AI Product Partnerships",
       "company": "Pinterest",
       "location": "San Francisco, CA, US; Remote, US",
       "level": "entry",
-      "fit_score": 75,
-      "why_fit": "AI/LLM background, partnerships GTM focus, remote option, media/culture platform intersection.",
+      "fit_score": 78,
+      "why_fit": "GTM/partnerships focus, AI/LLM background, remote-first, culture-forward brand intersection.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8319154",
       "source": "Pinterest Greenhouse",
       "posted_date": "2026-11-16",
       "id": "businessdevelopmentaiproductpartnerships|pinterest",
-      "fetched_at": "2026-12-04T22:15:56.562Z"
+      "fetched_at": "2026-12-05T22:06:06.435Z"
     },
     {
       "title": "Content Enablement Intern 2027 (USA)",
@@ -33,15 +33,119 @@
       "location": "San Francisco, CA, US; Remote, US",
       "level": "entry",
       "fit_score": 68,
-      "why_fit": "Remote, entry-level, media/culture focus, ops-adjacent content strategy work aligns with interests.",
+      "why_fit": "Remote, media/culture intersection, cross-functional ops exposure, genuine work-life balance culture.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334884",
       "source": "Pinterest Greenhouse",
       "posted_date": "2026-11-06",
       "id": "contentenablementintern2027usa|pinterest",
-      "fetched_at": "2026-12-04T22:15:56.562Z"
+      "fetched_at": "2026-12-05T22:06:06.435Z"
     }
   ],
   "discovery": [
+    {
+      "title": "Paid Media Influencer Analyst",
+      "company": "Hims & Hers",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 78,
+      "why_fit": "Analytics + marketing intersection, established remote-first company, culture-forward health brand",
+      "url": "https://jobicy.com/jobs/158916-paid-media-influencer-analyst",
+      "source": "Jobicy",
+      "posted_date": "2026-12-05",
+      "id": "paidmediainfluenceranalyst|himshers",
+      "fetched_at": "2026-12-05T22:06:06.435Z"
+    },
+    {
+      "title": "Business Solutions Partner - Enterprise AI",
+      "company": "6sense",
+      "location": "Costa Rica",
+      "level": "entry",
+      "fit_score": 72,
+      "why_fit": "AI-focused, partnerships/GTM aligned, remote-friendly, decision-making tech intersection",
+      "url": "https://jobicy.com/jobs/158961-business-solutions-partner-enterprise-ai",
+      "source": "Jobicy",
+      "posted_date": "2026-12-05",
+      "id": "businesssolutionspartnerenterpriseai|6sense",
+      "fetched_at": "2026-12-05T22:06:06.435Z"
+    },
+    {
+      "title": "Growth Marketing Manager",
+      "company": "Amplemarket",
+      "location": "Europe, USA",
+      "level": "entry",
+      "fit_score": 70,
+      "why_fit": "GTM + growth focus, remote-first established company, analytics-driven marketing role",
+      "url": "https://jobicy.com/jobs/167524-growth-marketing-manager-8",
+      "source": "Jobicy",
+      "posted_date": "2026-12-05",
+      "id": "growthmarketingmanager|amplemarket",
+      "fetched_at": "2026-12-05T22:06:06.435Z"
+    },
+    {
+      "title": "Financial Analyst",
+      "company": "Canonical",
+      "location": "LATAM, Canada, USA",
+      "level": "entry",
+      "fit_score": 68,
+      "why_fit": "Established tech company, remote-friendly, data analytics + economic analysis applicable",
+      "url": "https://jobicy.com/jobs/158999-financial-analyst-5",
+      "source": "Jobicy",
+      "posted_date": "2026-12-05",
+      "id": "financialanalyst|canonical",
+      "fetched_at": "2026-12-05T22:06:06.435Z"
+    },
+    {
+      "title": "Associate Affiliate / Live Creator Manager (12-month contract)",
+      "company": "Nex",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 65,
+      "why_fit": "Culture + media intersection, partnerships/GTM work, creator economy alignment",
+      "url": "https://jobicy.com/jobs/167563-associate-affiliate-live-creator-manager-12-month-contract",
+      "source": "Jobicy",
+      "posted_date": "2026-12-05",
+      "id": "associateaffiliatelivecreatormanager12monthcontract|nex",
+      "fetched_at": "2026-12-05T22:06:06.435Z"
+    },
+    {
+      "title": "Business Development Representative, BDR",
+      "company": "Braze",
+      "location": "Mexico",
+      "level": "entry",
+      "fit_score": 62,
+      "why_fit": "GTM + partnerships pathway, established marketing tech company, entry-level sales/strategy",
+      "url": "https://jobicy.com/jobs/158897-business-development-representative-bdr-2",
+      "source": "Jobicy",
+      "posted_date": "2026-12-05",
+      "id": "businessdevelopmentrepresentativebdr|braze",
+      "fetched_at": "2026-12-05T22:06:06.435Z"
+    },
+    {
+      "title": "Operations Specialist",
+      "company": "Amplemarket",
+      "location": "Portugal",
+      "level": "entry",
+      "fit_score": 61,
+      "why_fit": "Operations + data analytics blend, remote-first established company, project management skills",
+      "url": "https://jobicy.com/jobs/167532-operations-specialist-2",
+      "source": "Jobicy",
+      "posted_date": "2026-12-05",
+      "id": "operationsspecialist|amplemarket",
+      "fetched_at": "2026-12-05T22:06:06.435Z"
+    },
+    {
+      "title": "IT Operations Analyst",
+      "company": "UpGuard",
+      "location": "Australia",
+      "level": "entry",
+      "fit_score": 58,
+      "why_fit": "Operations analyst role, security/tech firm, data-driven decision-making focus",
+      "url": "https://jobicy.com/jobs/167526-it-operations-analyst-2",
+      "source": "Jobicy",
+      "posted_date": "2026-12-05",
+      "id": "itoperationsanalyst|upguard",
+      "fetched_at": "2026-12-05T22:06:06.435Z"
+    },
     {
       "title": "Graduate Recruitment Analyst",
       "company": "Canonical",
