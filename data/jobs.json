@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T01:05:11.370Z",
+  "lastUpdated": "2026-12-10T05:22:36.778Z",
   "companies": [
     {
       "title": "Data Analytics Engineer II",
@@ -7,12 +7,12 @@
       "location": "Remote, US",
       "level": "mid",
       "fit_score": 85,
-      "why_fit": "Direct match: data analytics, SQL/Python skills, remote-first, culture-forward brand intersection.",
+      "why_fit": "Direct match: data analytics, SQL, Python, remote. Perfect skill alignment with candidate background.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8213988",
-      "source": "Pinterest Greenhouse",
+      "source": "Pinterest Careers",
       "posted_date": "2026-11-23",
       "id": "dataanalyticsengineerii|pinterest",
-      "fetched_at": "2026-12-09T01:05:11.370Z"
+      "fetched_at": "2026-12-10T05:22:36.778Z"
     },
     {
       "title": "Business Development, AI Product Partnerships",
@@ -20,28 +20,93 @@
       "location": "Remote, US",
       "level": "entry",
       "fit_score": 78,
-      "why_fit": "AI/LLM background, partnerships GTM focus, remote option, media/culture alignment with Pinterest platform.",
+      "why_fit": "GTM, partnerships, AI/LLM background. Remote-first, culture-forward platform, growth-focused role.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8319154",
-      "source": "Pinterest Greenhouse",
+      "source": "Pinterest Careers",
       "posted_date": "2026-11-16",
       "id": "businessdevelopmentaiproductpartnerships|pinterest",
-      "fetched_at": "2026-12-09T01:05:11.370Z"
+      "fetched_at": "2026-12-10T05:22:36.778Z"
     },
     {
-      "title": "Industry Manager II",
+      "title": "Content Enablement Intern 2027 (USA)",
       "company": "Pinterest",
-      "location": "Toronto, ON, CA",
-      "level": "mid",
+      "location": "Remote, US",
+      "level": "entry",
       "fit_score": 72,
-      "why_fit": "GTM/partnerships/market research adjacent; not remote but Toronto accessible; culture-forward brand fit.",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8201668",
-      "source": "Pinterest Greenhouse",
-      "posted_date": "2026-12-04",
-      "id": "industrymanagerii|pinterest",
-      "fetched_at": "2026-12-09T01:05:11.370Z"
+      "why_fit": "Recent grad eligible, remote, media/culture-forward brand. Product and community work experience relevant.",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334884",
+      "source": "Pinterest Careers",
+      "posted_date": "2026-11-06",
+      "id": "contentenablementintern2027usa|pinterest",
+      "fetched_at": "2026-12-10T05:22:36.778Z"
     }
   ],
   "discovery": [
+    {
+      "title": "Business Intelligence Manager II",
+      "company": "Instacart",
+      "location": "USA",
+      "level": "mid",
+      "fit_score": 78,
+      "why_fit": "Established remote-first company, data analytics focus aligns with SQL/Python skills, manager-level growth opportunity.",
+      "url": "https://jobicy.com/jobs/168223-business-intelligence-manager-ii",
+      "source": "Jobicy",
+      "posted_date": "2026-12-09",
+      "id": "businessintelligencemanagerii|instacart",
+      "fetched_at": "2026-12-10T05:22:36.778Z"
+    },
+    {
+      "title": "Risk Analyst",
+      "company": "Fin",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 65,
+      "why_fit": "Entry-level analyst role, fintech background fits data analytics and decision-making interests, remote USA.",
+      "url": "https://jobicy.com/jobs/168218-risk-analyst-2",
+      "source": "Jobicy",
+      "posted_date": "2026-12-09",
+      "id": "riskanalyst|fin",
+      "fetched_at": "2026-12-10T05:22:36.778Z"
+    },
+    {
+      "title": "Product Marketing Manager - Mexico",
+      "company": "JumpCloud",
+      "location": "Mexico",
+      "level": "mid",
+      "fit_score": 62,
+      "why_fit": "GTM and marketing alignment, mid-level opportunity, tech-forward company culture focus.",
+      "url": "https://jobicy.com/jobs/168189-product-marketing-manager-mexico",
+      "source": "Jobicy",
+      "posted_date": "2026-12-09",
+      "id": "productmarketingmanagermexico|jumpcloud",
+      "fetched_at": "2026-12-10T05:22:36.778Z"
+    },
+    {
+      "title": "GTM Strategy Program Manager - Mexico",
+      "company": "JumpCloud",
+      "location": "Mexico",
+      "level": "mid",
+      "fit_score": 61,
+      "why_fit": "Direct GTM strategy match, program management fits operations/strategy interests, tech company.",
+      "url": "https://jobicy.com/jobs/168175-gtm-strategy-program-manager-mexico",
+      "source": "Jobicy",
+      "posted_date": "2026-12-09",
+      "id": "gtmstrategyprogrammanagermexico|jumpcloud",
+      "fetched_at": "2026-12-10T05:22:36.778Z"
+    },
+    {
+      "title": "Partner Growth Manager (LATAM)",
+      "company": "Acceleration Partners",
+      "location": "Mexico",
+      "level": "mid",
+      "fit_score": 60,
+      "why_fit": "Growth and partnerships focus, mid-level, established performance marketing company with remote flexibility.",
+      "url": "https://jobicy.com/jobs/168182-partner-growth-manager-latam-2",
+      "source": "Jobicy",
+      "posted_date": "2026-12-09",
+      "id": "partnergrowthmanagerlatam|accelerationpartners",
+      "fetched_at": "2026-12-10T05:22:36.778Z"
+    },
     {
       "title": "Data Analyst",
       "company": "Everway",
@@ -327,84 +392,6 @@
       "posted_date": "2026-12-05",
       "id": "itoperationsanalyst|upguard",
       "fetched_at": "2026-12-05T22:06:06.435Z"
-    },
-    {
-      "title": "Graduate Recruitment Analyst",
-      "company": "Canonical",
-      "location": "EMEA",
-      "level": "entry",
-      "fit_score": 72,
-      "why_fit": "Entry-level role at established remote-first company; analytics and operations focus aligns with skillset.",
-      "url": "https://jobicy.com/jobs/166916-graduate-recruitment-analyst",
-      "source": "Jobicy",
-      "posted_date": "2026-12-04",
-      "id": "graduaterecruitmentanalyst|canonical",
-      "fetched_at": "2026-12-04T22:15:56.562Z"
-    },
-    {
-      "title": "BAP - Data Analyst",
-      "company": "Binance",
-      "location": "Hong Kong",
-      "level": "entry",
-      "fit_score": 68,
-      "why_fit": "Entry-level data analyst program at established fintech; direct data skills match, though location constraint.",
-      "url": "https://jobicy.com/jobs/152307-bap-data-analyst",
-      "source": "Jobicy",
-      "posted_date": "2026-12-04",
-      "id": "bapdataanalyst|binance",
-      "fetched_at": "2026-12-04T22:15:56.562Z"
-    },
-    {
-      "title": "QA Analyst (Future Roles)",
-      "company": "Testlio",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 65,
-      "why_fit": "Entry-level, remote-first QA role with global flexibility; product evaluation experience translates well.",
-      "url": "https://jobicy.com/jobs/152333-qa-analyst-future-roles",
-      "source": "Jobicy",
-      "posted_date": "2026-12-04",
-      "id": "qaanalystfutureroles|testlio",
-      "fetched_at": "2026-12-04T22:15:56.562Z"
-    },
-    {
-      "title": "Business Development Manager - Sportsbook, LATAM",
-      "company": "Genius Sports",
-      "location": "Mexico",
-      "level": "mid",
-      "fit_score": 62,
-      "why_fit": "Mid-level GTM/partnerships role; culture-forward sports angle; location near candidate preferences.",
-      "url": "https://jobicy.com/jobs/167458-business-development-manager-sportsbook-latam",
-      "source": "Jobicy",
-      "posted_date": "2026-12-04",
-      "id": "businessdevelopmentmanagersportsbooklatam|geniussports",
-      "fetched_at": "2026-12-04T22:15:56.562Z"
-    },
-    {
-      "title": "Brand Performance Marketer",
-      "company": "ChargePoint",
-      "location": "USA",
-      "level": "mid",
-      "fit_score": 58,
-      "why_fit": "Mid-level marketing analytics role; established remote-friendly company; data-driven marketing alignment.",
-      "url": "https://jobicy.com/jobs/167426-brand-performance-marketer",
-      "source": "Jobicy",
-      "posted_date": "2026-12-04",
-      "id": "brandperformancemarketer|chargepoint",
-      "fetched_at": "2026-12-04T22:15:56.562Z"
-    },
-    {
-      "title": "Alliance Marketing Manager",
-      "company": "ChargePoint",
-      "location": "USA",
-      "level": "mid",
-      "fit_score": 56,
-      "why_fit": "Mid-level partnerships/marketing role; established company; GTM and strategy experience valued.",
-      "url": "https://jobicy.com/jobs/167419-alliance-marketing-manager",
-      "source": "Jobicy",
-      "posted_date": "2026-12-04",
-      "id": "alliancemarketingmanager|chargepoint",
-      "fetched_at": "2026-12-04T22:15:56.562Z"
     }
   ]
 }
