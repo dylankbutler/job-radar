@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T07:23:49.577Z",
+  "lastUpdated": "2026-12-12T07:20:03.354Z",
   "companies": [
     {
       "title": "Data Analytics Engineer II",
@@ -7,12 +7,12 @@
       "location": "Remote, US",
       "level": "mid",
       "fit_score": 82,
-      "why_fit": "Direct match for data analytics background; remote; culture-forward platform aligns with interests.",
+      "why_fit": "Direct match: data analytics, SQL, Python expertise. Remote-first. Culture-forward platform aligns with interests.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8213988",
       "source": "Pinterest Greenhouse",
       "posted_date": "2026-11-23",
       "id": "dataanalyticsengineerii|pinterest",
-      "fetched_at": "2026-12-11T07:23:49.577Z"
+      "fetched_at": "2026-12-12T07:20:03.354Z"
     },
     {
       "title": "Business Development, AI Product Partnerships",
@@ -20,28 +20,158 @@
       "location": "Remote, US",
       "level": "entry",
       "fit_score": 75,
-      "why_fit": "GTM/partnerships interest; AI/LLM evaluation background; remote; media/culture tech intersection.",
+      "why_fit": "AI/LLM background, partnerships GTM focus. Remote. Media/culture intersection aligns with Pinterest platform.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8319154",
       "source": "Pinterest Greenhouse",
       "posted_date": "2026-11-16",
       "id": "businessdevelopmentaiproductpartnerships|pinterest",
-      "fetched_at": "2026-12-11T07:23:49.577Z"
+      "fetched_at": "2026-12-12T07:20:03.354Z"
     },
     {
-      "title": "Content Enablement Intern 2027 (USA)",
+      "title": "Industry Manager II",
       "company": "Pinterest",
-      "location": "Remote, US",
-      "level": "entry",
+      "location": "Toronto, ON, CA",
+      "level": "mid",
       "fit_score": 68,
-      "why_fit": "Entry-level, remote, culture-forward brand; aligns with product/community/GTM interests.",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334884",
+      "why_fit": "GTM, market research, partnerships across verticals. Data-driven decision-making. Culture-forward brand.",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8201668",
       "source": "Pinterest Greenhouse",
-      "posted_date": "2026-11-06",
-      "id": "contentenablementintern2027usa|pinterest",
-      "fetched_at": "2026-12-11T07:23:49.577Z"
+      "posted_date": "2026-12-04",
+      "id": "industrymanagerii|pinterest",
+      "fetched_at": "2026-12-12T07:20:03.354Z"
     }
   ],
   "discovery": [
+    {
+      "title": "Marketing & GTM Data Analyst",
+      "company": "Deepgram",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 92,
+      "why_fit": "Perfect match: data analytics, GTM, and AI/LLM company. Established, remote-first.",
+      "url": "https://jobicy.com/jobs/161415-marketing-gtm-data-analyst",
+      "source": "Jobicy",
+      "posted_date": "2026-12-12",
+      "id": "marketinggtmdataanalyst|deepgram",
+      "fetched_at": "2026-12-12T07:20:03.354Z"
+    },
+    {
+      "title": "Revenue Operations Analyst",
+      "company": "Deepgram",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 85,
+      "why_fit": "Operations and analytics role at established AI company with strong remote culture.",
+      "url": "https://jobicy.com/jobs/161403-revenue-operations-analyst",
+      "source": "Jobicy",
+      "posted_date": "2026-12-12",
+      "id": "revenueoperationsanalyst|deepgram",
+      "fetched_at": "2026-12-12T07:20:03.354Z"
+    },
+    {
+      "title": "Growth Marketing Intern",
+      "company": "Reedsy",
+      "location": "Canada, France, Netherlands, Portugal, Spain, UK, USA",
+      "level": "entry",
+      "fit_score": 78,
+      "why_fit": "Growth and marketing focus. Media/publishing platform. Fully distributed, culture-forward.",
+      "url": "https://jobicy.com/jobs/161266-growth-marketing-intern",
+      "source": "Jobicy",
+      "posted_date": "2026-12-12",
+      "id": "growthmarketingintern|reedsy",
+      "fetched_at": "2026-12-12T07:20:03.354Z"
+    },
+    {
+      "title": "Content Marketing Intern",
+      "company": "Reedsy",
+      "location": "Canada, France, Netherlands, UK, USA",
+      "level": "entry",
+      "fit_score": 72,
+      "why_fit": "Media/creative platform. Content-focused GTM work. Established remote-first company.",
+      "url": "https://jobicy.com/jobs/161349-content-marketing-intern",
+      "source": "Jobicy",
+      "posted_date": "2026-12-12",
+      "id": "contentmarketingintern|reedsy",
+      "fetched_at": "2026-12-12T07:20:03.354Z"
+    },
+    {
+      "title": "Blockchain Intelligence Analyst, Transnational Crime Organizations",
+      "company": "TRM Labs",
+      "location": "EMEA, USA",
+      "level": "entry",
+      "fit_score": 68,
+      "why_fit": "Data analysis and intelligence work. Tech-forward fintech. Remote-friendly established company.",
+      "url": "https://jobicy.com/jobs/161263-blockchain-intelligence-analyst-transnational-crime-organizations",
+      "source": "Jobicy",
+      "posted_date": "2026-12-12",
+      "id": "blockchainintelligenceanalysttransnationalcrimeorganizations|trmlabs",
+      "fetched_at": "2026-12-12T07:20:03.354Z"
+    },
+    {
+      "title": "Operations Risk Analyst",
+      "company": "Kalshi",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 65,
+      "why_fit": "Operations and risk analysis. Early-mid stage but established enough. Data-heavy role.",
+      "url": "https://jobicy.com/jobs/152900-operations-risk-analyst",
+      "source": "Jobicy",
+      "posted_date": "2026-12-12",
+      "id": "operationsriskanalyst|kalshi",
+      "fetched_at": "2026-12-12T07:20:03.354Z"
+    },
+    {
+      "title": "People Systems & Payroll Analyst",
+      "company": "Carrot",
+      "location": "Anywhere",
+      "level": "entry",
+      "fit_score": 62,
+      "why_fit": "Operations and systems work. Fully remote. Entry-level operations analyst opportunity.",
+      "url": "https://jobicy.com/jobs/168499-people-systems-payroll-analyst",
+      "source": "Jobicy",
+      "posted_date": "2026-12-11",
+      "id": "peoplesystemspayrollanalyst|carrot",
+      "fetched_at": "2026-12-12T07:20:03.354Z"
+    },
+    {
+      "title": "Global Collections Analyst Intern",
+      "company": "Dropbox",
+      "location": "Ireland",
+      "level": "entry",
+      "fit_score": 58,
+      "why_fit": "Established tech company. Analytics focus. Intern level but prestigious brand.",
+      "url": "https://jobicy.com/jobs/168485-global-collections-analyst-intern",
+      "source": "Jobicy",
+      "posted_date": "2026-12-11",
+      "id": "globalcollectionsanalystintern|dropbox",
+      "fetched_at": "2026-12-12T07:20:03.354Z"
+    },
+    {
+      "title": "Manager, Commercial Insights and Strategy",
+      "company": "Doximity",
+      "location": "USA",
+      "level": "mid",
+      "fit_score": 68,
+      "why_fit": "Strategy and market research. Healthcare tech. Established with solid remote practices.",
+      "url": "https://jobicy.com/jobs/161241-manager-commercial-insights-and-strategy",
+      "source": "Jobicy",
+      "posted_date": "2026-12-12",
+      "id": "managercommercialinsightsandstrategy|doximity",
+      "fetched_at": "2026-12-12T07:20:03.354Z"
+    },
+    {
+      "title": "Field Marketing Manager, Firefox Enterprise",
+      "company": "Mozilla",
+      "location": "France",
+      "level": "mid",
+      "fit_score": 65,
+      "why_fit": "GTM and marketing. Iconic open-source brand. Established remote culture, Europe-based.",
+      "url": "https://jobicy.com/jobs/161352-field-marketing-manager-firefox-enterprise",
+      "source": "Jobicy",
+      "posted_date": "2026-12-12",
+      "id": "fieldmarketingmanagerfirefoxenterprise|mozilla",
+      "fetched_at": "2026-12-12T07:20:03.354Z"
+    },
     {
       "title": "Community Growth Manager",
       "company": "Reedsy",
@@ -340,19 +470,6 @@
       "posted_date": "2026-12-07",
       "id": "summer2027marketingintern|amplify",
       "fetched_at": "2026-12-08T03:54:23.105Z"
-    },
-    {
-      "title": "Compliance Analyst (Night Shift- Pacific Time)",
-      "company": "AlphaSense",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 42,
-      "why_fit": "Entry-level analyst role with Pacific timezone alignment; established fintech firm but limited culture/interests fit.",
-      "url": "https://jobicy.com/jobs/159138-compliance-analyst-night-shift-pacific-time",
-      "source": "Jobicy",
-      "posted_date": "2026-12-06",
-      "id": "complianceanalystnightshiftpacifictime|alphasense",
-      "fetched_at": "2026-12-06T22:11:05.123Z"
     }
   ]
 }
