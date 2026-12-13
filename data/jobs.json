@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T07:20:03.354Z",
+  "lastUpdated": "2026-12-13T05:46:45.002Z",
   "companies": [
     {
       "title": "Data Analytics Engineer II",
@@ -7,12 +7,12 @@
       "location": "Remote, US",
       "level": "mid",
       "fit_score": 82,
-      "why_fit": "Direct match: data analytics, SQL, Python expertise. Remote-first. Culture-forward platform aligns with interests.",
+      "why_fit": "Direct match: data analytics, SQL/Python expertise, remote-first, culture-forward brand intersection.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8213988",
       "source": "Pinterest Greenhouse",
       "posted_date": "2026-11-23",
       "id": "dataanalyticsengineerii|pinterest",
-      "fetched_at": "2026-12-12T07:20:03.354Z"
+      "fetched_at": "2026-12-13T05:46:45.002Z"
     },
     {
       "title": "Business Development, AI Product Partnerships",
@@ -20,28 +20,67 @@
       "location": "Remote, US",
       "level": "entry",
       "fit_score": 75,
-      "why_fit": "AI/LLM background, partnerships GTM focus. Remote. Media/culture intersection aligns with Pinterest platform.",
+      "why_fit": "AI/LLM background, partnerships interest, remote, media/culture brand, decision-making focus.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8319154",
       "source": "Pinterest Greenhouse",
       "posted_date": "2026-11-16",
       "id": "businessdevelopmentaiproductpartnerships|pinterest",
-      "fetched_at": "2026-12-12T07:20:03.354Z"
+      "fetched_at": "2026-12-13T05:46:45.002Z"
     },
     {
-      "title": "Industry Manager II",
+      "title": "Product Manager Intern 2027 (USA)",
       "company": "Pinterest",
-      "location": "Toronto, ON, CA",
-      "level": "mid",
-      "fit_score": 68,
-      "why_fit": "GTM, market research, partnerships across verticals. Data-driven decision-making. Culture-forward brand.",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8201668",
+      "location": "San Francisco, CA, US",
+      "level": "entry",
+      "fit_score": 73,
+      "why_fit": "Product/UX background, shipped iOS app, culture-forward brand, product analyst adjacent role.",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
       "source": "Pinterest Greenhouse",
-      "posted_date": "2026-12-04",
-      "id": "industrymanagerii|pinterest",
-      "fetched_at": "2026-12-12T07:20:03.354Z"
+      "posted_date": "2026-12-11",
+      "id": "productmanagerintern2027usa|pinterest",
+      "fetched_at": "2026-12-13T05:46:45.002Z"
     }
   ],
   "discovery": [
+    {
+      "title": "Business Development Representative I (m/f/d)",
+      "company": "Wellhub",
+      "location": "Germany",
+      "level": "entry",
+      "fit_score": 68,
+      "why_fit": "Entry-level GTM/partnerships role at established wellness tech company with remote flexibility.",
+      "url": "https://jobicy.com/jobs/168700-business-development-representative-i-m-f-d-2",
+      "source": "Jobicy",
+      "posted_date": "2026-12-12",
+      "id": "businessdevelopmentrepresentativeimfd|wellhub",
+      "fetched_at": "2026-12-13T05:46:45.002Z"
+    },
+    {
+      "title": "Strategy & Operations Manager, Global Operations & Service",
+      "company": "TripActions",
+      "location": "USA",
+      "level": "mid",
+      "fit_score": 65,
+      "why_fit": "Mid-level operations/strategy role at established remote-first company; strong analytics component.",
+      "url": "https://jobicy.com/jobs/168694-strategy-operations-manager-global-operations-service",
+      "source": "Jobicy",
+      "posted_date": "2026-12-12",
+      "id": "strategyoperationsmanagerglobaloperationsservice|tripactions",
+      "fetched_at": "2026-12-13T05:46:45.002Z"
+    },
+    {
+      "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
+      "company": "Lemonade",
+      "location": "France, Netherlands",
+      "level": "entry",
+      "fit_score": 62,
+      "why_fit": "Entry-level customer-facing role at innovative fintech; remote-first; culture-forward brand alignment.",
+      "url": "https://jobicy.com/jobs/168705-claims-experience-advocate-french-market-netherlands-or-france-remote-3",
+      "source": "Jobicy",
+      "posted_date": "2026-12-12",
+      "id": "claimsexperienceadvocatefrenchmarketnetherlandsorfranceremote|lemonade",
+      "fetched_at": "2026-12-13T05:46:45.002Z"
+    },
     {
       "title": "Marketing & GTM Data Analyst",
       "company": "Deepgram",
@@ -392,84 +431,6 @@
       "posted_date": "2026-12-08",
       "id": "producercommissionanalyst|signersnational",
       "fetched_at": "2026-12-09T01:05:11.370Z"
-    },
-    {
-      "title": "Product Operations Analyst - Digital Health",
-      "company": "Evio Pharmacy Solutions",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 72,
-      "why_fit": "Entry-level ops/analyst role matching skillset; remote USA; established company with stable culture.",
-      "url": "https://jobicy.com/jobs/167928-product-operations-analyst-digital-health",
-      "source": "Jobicy",
-      "posted_date": "2026-12-07",
-      "id": "productoperationsanalystdigitalhealth|eviopharmacysolutions",
-      "fetched_at": "2026-12-08T03:54:23.105Z"
-    },
-    {
-      "title": "Data Analyst II",
-      "company": "Motive",
-      "location": "APAC",
-      "level": "mid",
-      "fit_score": 68,
-      "why_fit": "Mid-level data analyst role; established tech company; direct match for analytics background and SQL/Python skills.",
-      "url": "https://jobicy.com/jobs/167731-data-analyst-ii",
-      "source": "Jobicy",
-      "posted_date": "2026-12-06",
-      "id": "dataanalystii|motive",
-      "fetched_at": "2026-12-08T03:54:23.105Z"
-    },
-    {
-      "title": "Deal Desk Analyst",
-      "company": "Appfire",
-      "location": "Spain",
-      "level": "entry",
-      "fit_score": 65,
-      "why_fit": "Entry-level analyst role; established SaaS company; involves data analysis and business operations.",
-      "url": "https://jobicy.com/jobs/167759-deal-desk-analyst-7",
-      "source": "Jobicy",
-      "posted_date": "2026-12-06",
-      "id": "dealdeskanalyst|appfire",
-      "fetched_at": "2026-12-08T03:54:23.105Z"
-    },
-    {
-      "title": "Revenue Operations Manager",
-      "company": "Influ2",
-      "location": "USA",
-      "level": "mid",
-      "fit_score": 62,
-      "why_fit": "Mid-level ops role; USA remote; aligns with operations, analytics, and GTM interests.",
-      "url": "https://jobicy.com/jobs/167956-revenue-operations-manager-3",
-      "source": "Jobicy",
-      "posted_date": "2026-12-07",
-      "id": "revenueoperationsmanager|influ2",
-      "fetched_at": "2026-12-08T03:54:23.105Z"
-    },
-    {
-      "title": "Partnerships Manager (North West)",
-      "company": "Allica Bank",
-      "location": "UK",
-      "level": "mid",
-      "fit_score": 58,
-      "why_fit": "Partnerships role at established bank; aligns with GTM and partnerships interests; potential remote flexibility.",
-      "url": "https://jobicy.com/jobs/167889-partnerships-manager-north-west",
-      "source": "Jobicy",
-      "posted_date": "2026-12-07",
-      "id": "partnershipsmanagernorthwest|allicabank",
-      "fetched_at": "2026-12-08T03:54:23.105Z"
-    },
-    {
-      "title": "Summer 2027: Marketing Intern",
-      "company": "Amplify",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 45,
-      "why_fit": "Entry-level marketing; USA; but internship level below target experience range and timeline unclear.",
-      "url": "https://jobicy.com/jobs/167918-summer-2027-marketing-intern",
-      "source": "Jobicy",
-      "posted_date": "2026-12-07",
-      "id": "summer2027marketingintern|amplify",
-      "fetched_at": "2026-12-08T03:54:23.105Z"
     }
   ]
 }
