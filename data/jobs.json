@@ -1,47 +1,86 @@
 {
-  "lastUpdated": "2026-12-17T19:28:41.295Z",
+  "lastUpdated": "2026-12-18T19:23:33.209Z",
   "companies": [
     {
       "title": "Data Analytics Engineer II",
       "company": "Pinterest",
       "location": "San Francisco, CA, US; Remote, US",
       "level": "mid",
-      "fit_score": 85,
-      "why_fit": "Direct match: remote data analytics, SQL/Python skills, culture-forward brand with work-life balance.",
+      "fit_score": 82,
+      "why_fit": "Direct match: remote-eligible, data analytics focus, economics background applicable, culture-forward platform.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8213988",
       "source": "Pinterest Careers",
-      "posted_date": "2026-11-23",
+      "posted_date": "2026-12-18",
       "id": "dataanalyticsengineerii|pinterest",
-      "fetched_at": "2026-12-17T19:28:41.295Z"
+      "fetched_at": "2026-12-18T19:23:33.209Z"
     },
     {
       "title": "Business Development, AI Product Partnerships",
       "company": "Pinterest",
       "location": "San Francisco, CA, US; Remote, US",
       "level": "entry",
-      "fit_score": 78,
-      "why_fit": "AI/LLM background, partnerships GTM focus, remote option, intersection of tech and culture at Pinterest.",
+      "fit_score": 75,
+      "why_fit": "Remote option, partnerships/GTM interest, AI/LLM evaluation background, decision-making at intersection tech/culture.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8319154",
       "source": "Pinterest Careers",
-      "posted_date": "2026-11-16",
+      "posted_date": "2026-12-18",
       "id": "businessdevelopmentaiproductpartnerships|pinterest",
-      "fetched_at": "2026-12-17T19:28:41.295Z"
+      "fetched_at": "2026-12-18T19:23:33.209Z"
     },
     {
       "title": "CAO Transformation Program Manager",
       "company": "Pinterest",
       "location": "Chicago, IL, US; Remote, US",
       "level": "mid",
-      "fit_score": 72,
-      "why_fit": "Program management, operations, remote-first, stable company culture aligned with candidate values.",
+      "fit_score": 68,
+      "why_fit": "Remote-eligible, project management background, operations/strategy adjacent, culture-forward brand fit.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8444348",
       "source": "Pinterest Careers",
-      "posted_date": "2026-12-14",
+      "posted_date": "2026-12-18",
       "id": "caotransformationprogrammanager|pinterest",
-      "fetched_at": "2026-12-17T19:28:41.295Z"
+      "fetched_at": "2026-12-18T19:23:33.209Z"
     }
   ],
   "discovery": [
+    {
+      "title": "Lifecycle Marketing Manager",
+      "company": "Felix Health",
+      "location": "Canada",
+      "level": "entry",
+      "fit_score": 72,
+      "why_fit": "Marketing role at established health company; aligns with GTM/marketing interests and remote-first setup.",
+      "url": "https://jobicy.com/jobs/169898-lifecycle-marketing-manager-3",
+      "source": "Jobicy",
+      "posted_date": "2026-12-18",
+      "id": "lifecyclemarketingmanager|felixhealth",
+      "fetched_at": "2026-12-18T19:23:33.209Z"
+    },
+    {
+      "title": "Relentlessly Curious Payments Operations Specialist",
+      "company": "YNAB",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 68,
+      "why_fit": "Operations at fintech with strong culture; remote-first, entry-level, aligns with operations interests.",
+      "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+      "source": "Remotive",
+      "posted_date": null,
+      "id": "relentlesslycuriouspaymentsoperationsspecialist|ynab",
+      "fetched_at": "2026-12-18T19:23:33.209Z"
+    },
+    {
+      "title": "Marketing Analyst III, Germany",
+      "company": "iFIT",
+      "location": "Germany",
+      "level": "mid",
+      "fit_score": 65,
+      "why_fit": "Marketing analytics role; fitness/culture brand; remote work; analytics background matches perfectly.",
+      "url": "https://jobicy.com/jobs/169885-marketing-analyst-iii-germany-2",
+      "source": "Jobicy",
+      "posted_date": "2026-12-18",
+      "id": "marketinganalystiiigermany|ifit",
+      "fetched_at": "2026-12-18T19:23:33.209Z"
+    },
     {
       "title": "Associate Quality Analyst - Generative AI Data Quality",
       "company": "Welo Global",
@@ -548,45 +587,6 @@
       "posted_date": "2026-12-13",
       "id": "fieldmarketingmanager|reachsecurity",
       "fetched_at": "2026-12-14T05:23:38.863Z"
-    },
-    {
-      "title": "Business Development Representative I (m/f/d)",
-      "company": "Wellhub",
-      "location": "Germany",
-      "level": "entry",
-      "fit_score": 68,
-      "why_fit": "Entry-level GTM/partnerships role at established wellness tech company with remote flexibility.",
-      "url": "https://jobicy.com/jobs/168700-business-development-representative-i-m-f-d-2",
-      "source": "Jobicy",
-      "posted_date": "2026-12-12",
-      "id": "businessdevelopmentrepresentativeimfd|wellhub",
-      "fetched_at": "2026-12-13T05:46:45.002Z"
-    },
-    {
-      "title": "Strategy & Operations Manager, Global Operations & Service",
-      "company": "TripActions",
-      "location": "USA",
-      "level": "mid",
-      "fit_score": 65,
-      "why_fit": "Mid-level operations/strategy role at established remote-first company; strong analytics component.",
-      "url": "https://jobicy.com/jobs/168694-strategy-operations-manager-global-operations-service",
-      "source": "Jobicy",
-      "posted_date": "2026-12-12",
-      "id": "strategyoperationsmanagerglobaloperationsservice|tripactions",
-      "fetched_at": "2026-12-13T05:46:45.002Z"
-    },
-    {
-      "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
-      "company": "Lemonade",
-      "location": "France, Netherlands",
-      "level": "entry",
-      "fit_score": 62,
-      "why_fit": "Entry-level customer-facing role at innovative fintech; remote-first; culture-forward brand alignment.",
-      "url": "https://jobicy.com/jobs/168705-claims-experience-advocate-french-market-netherlands-or-france-remote-3",
-      "source": "Jobicy",
-      "posted_date": "2026-12-12",
-      "id": "claimsexperienceadvocatefrenchmarketnetherlandsorfranceremote|lemonade",
-      "fetched_at": "2026-12-13T05:46:45.002Z"
     }
   ]
 }
