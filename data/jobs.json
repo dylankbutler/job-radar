@@ -1,31 +1,18 @@
 {
-  "lastUpdated": "2026-12-20T18:58:26.682Z",
+  "lastUpdated": "2026-12-21T22:18:37.106Z",
   "companies": [
-    {
-      "title": "Business Development, AI Product Partnerships",
-      "company": "Pinterest",
-      "location": "Remote, US",
-      "level": "entry",
-      "fit_score": 82,
-      "why_fit": "AI/LLM background + partnerships interest + remote. Culture-forward platform aligns with values.",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8319154",
-      "source": "Pinterest Careers",
-      "posted_date": "2026-12-18",
-      "id": "businessdevelopmentaiproductpartnerships|pinterest",
-      "fetched_at": "2026-12-20T18:58:26.682Z"
-    },
     {
       "title": "Data Analytics Engineer II",
       "company": "Pinterest",
       "location": "Remote, US",
-      "level": "entry",
-      "fit_score": 79,
-      "why_fit": "Direct match: data analytics + SQL/Python skills. Remote-first. Media/culture intersection.",
+      "level": "mid",
+      "fit_score": 82,
+      "why_fit": "Direct match: remote data analytics role leveraging SQL, Python, dashboards. Culture-forward platform aligned with interests.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8213988",
-      "source": "Pinterest Careers",
+      "source": "Pinterest Greenhouse",
       "posted_date": "2026-12-18",
       "id": "dataanalyticsengineerii|pinterest",
-      "fetched_at": "2026-12-20T18:58:26.682Z"
+      "fetched_at": "2026-12-21T22:18:37.106Z"
     },
     {
       "title": "CAO Transformation Program Manager",
@@ -33,15 +20,93 @@
       "location": "Remote, US",
       "level": "entry",
       "fit_score": 71,
-      "why_fit": "Program management + operations + remote. Transformation role leverages product/analytics background.",
+      "why_fit": "Program management and project coordination in remote role. Aligns with GTM/operations interests and culture-forward brand.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8444348",
-      "source": "Pinterest Careers",
+      "source": "Pinterest Greenhouse",
       "posted_date": "2026-12-18",
       "id": "caotransformationprogrammanager|pinterest",
-      "fetched_at": "2026-12-20T18:58:26.682Z"
+      "fetched_at": "2026-12-21T22:18:37.106Z"
+    },
+    {
+      "title": "Industry Manager II",
+      "company": "Pinterest",
+      "location": "Toronto, ON, CA",
+      "level": "mid",
+      "fit_score": 68,
+      "why_fit": "GTM, partnerships, market analysis in culture-forward platform. Location not ideal but adjacent to candidate geography.",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8201668",
+      "source": "Pinterest Greenhouse",
+      "posted_date": "2026-12-18",
+      "id": "industrymanagerii|pinterest",
+      "fetched_at": "2026-12-21T22:18:37.106Z"
     }
   ],
   "discovery": [
+    {
+      "title": "Relentlessly Curious Payments Operations Specialist",
+      "company": "YNAB",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 78,
+      "why_fit": "Operations role at established, culture-forward fintech; remote-first; aligns with operations interest.",
+      "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+      "source": "Remotive",
+      "posted_date": null,
+      "id": "relentlesslycuriouspaymentsoperationsspecialist|ynab",
+      "fetched_at": "2026-12-21T22:18:37.106Z"
+    },
+    {
+      "title": "People AI Operations Specialist",
+      "company": "Deepgram",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 72,
+      "why_fit": "AI-adjacent operations role; established remote company; matches tech + operations interests.",
+      "url": "https://jobicy.com/jobs/170293-people-ai-operations-specialist",
+      "source": "Jobicy",
+      "posted_date": "2026-12-21",
+      "id": "peopleaioperationsspecialist|deepgram",
+      "fetched_at": "2026-12-21T22:18:37.106Z"
+    },
+    {
+      "title": "Program Coordinator",
+      "company": "Rain",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 68,
+      "why_fit": "Entry-level coordinator role; potential culture/media alignment; remote opportunity.",
+      "url": "https://jobicy.com/jobs/170291-program-coordinator",
+      "source": "Jobicy",
+      "posted_date": "2026-12-21",
+      "id": "programcoordinator|rain",
+      "fetched_at": "2026-12-21T22:18:37.106Z"
+    },
+    {
+      "title": "Business Application Specialist (Customer Success & Support)",
+      "company": "Pleo",
+      "location": "Portugal, Spain",
+      "level": "entry",
+      "fit_score": 65,
+      "why_fit": "Operations/CS role at established fintech; potential remote flexibility; business analytics adjacent.",
+      "url": "https://jobicy.com/jobs/170253-business-application-specialist-customer-success-support",
+      "source": "Jobicy",
+      "posted_date": "2026-12-21",
+      "id": "businessapplicationspecialistcustomersuccesssupport|pleo",
+      "fetched_at": "2026-12-21T22:18:37.106Z"
+    },
+    {
+      "title": "B2B Marketing Manager (DACH)",
+      "company": "Ajax Systems",
+      "location": "Germany",
+      "level": "entry",
+      "fit_score": 58,
+      "why_fit": "GTM/marketing role at established company; entry-level positioning; remote potential.",
+      "url": "https://jobicy.com/jobs/170256-b2b-marketing-manager-dach",
+      "source": "Jobicy",
+      "posted_date": "2026-12-21",
+      "id": "b2bmarketingmanagerdach|ajaxsystems",
+      "fetched_at": "2026-12-21T22:18:37.106Z"
+    },
     {
       "title": "Product Data Scientist - New York",
       "company": "Conveo.ai",
@@ -144,19 +209,6 @@
       "source": "Jobicy",
       "posted_date": "2026-12-19",
       "id": "riskanalyst|flex",
-      "fetched_at": "2026-12-20T18:58:26.682Z"
-    },
-    {
-      "title": "Relentlessly Curious Payments Operations Specialist",
-      "company": "YNAB",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 56,
-      "why_fit": "Operations + community focus; remote-first culture-forward fintech; mission-driven brand.",
-      "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
-      "source": "Remotive",
-      "posted_date": null,
-      "id": "relentlesslycuriouspaymentsoperationsspecialist|ynab",
       "fetched_at": "2026-12-20T18:58:26.682Z"
     },
     {
@@ -574,45 +626,6 @@
       "posted_date": "2026-12-16",
       "id": "publicsectorpartnershipsaustralia|elevenlabs",
       "fetched_at": "2026-12-16T22:27:07.202Z"
-    },
-    {
-      "title": "Growth Associate",
-      "company": "PolicyMe",
-      "location": "Canada",
-      "level": "entry",
-      "fit_score": 68,
-      "why_fit": "Growth role matches career interests; associate-level; remote-first; fintech with strong culture.",
-      "url": "https://jobicy.com/jobs/162338-growth-associate",
-      "source": "Jobicy",
-      "posted_date": "2026-12-16",
-      "id": "growthassociate|policyme",
-      "fetched_at": "2026-12-16T07:14:55.155Z"
-    },
-    {
-      "title": "Founder's Associate, Strategy Team",
-      "company": "Flex",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 56,
-      "why_fit": "Strategy role; entry-level associate position; established company; aligns with decision-making interests.",
-      "url": "https://jobicy.com/jobs/169160-founder-s-associate-strategy-team",
-      "source": "Jobicy",
-      "posted_date": "2026-12-15",
-      "id": "foundersassociatestrategyteam|flex",
-      "fetched_at": "2026-12-16T07:14:55.155Z"
-    },
-    {
-      "title": "Product Manager",
-      "company": "Oddball",
-      "location": "USA",
-      "level": "mid",
-      "fit_score": 54,
-      "why_fit": "Product PM role; remote; mid-level; aligns with product/UX background and shipped app experience.",
-      "url": "https://jobicy.com/jobs/169266-product-manager-20",
-      "source": "Jobicy",
-      "posted_date": "2026-12-16",
-      "id": "productmanager|oddball",
-      "fetched_at": "2026-12-16T07:14:55.155Z"
     }
   ]
 }
