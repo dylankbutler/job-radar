@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T19:14:23.986Z",
+  "lastUpdated": "2026-12-27T19:20:00.026Z",
   "companies": [
     {
       "title": "CAO Transformation Program Manager",
@@ -7,12 +7,12 @@
       "location": "Remote, US",
       "level": "entry",
       "fit_score": 72,
-      "why_fit": "Program management aligns with operations/project management interests; remote-first; culture-forward company.",
+      "why_fit": "Program management aligns with operations/project management interests; remote-first; culture-forward platform.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8444348",
       "source": "Pinterest Careers",
       "posted_date": "2026-12-18",
       "id": "caotransformationprogrammanager|pinterest",
-      "fetched_at": "2026-12-26T19:14:23.986Z"
+      "fetched_at": "2026-12-27T19:20:00.026Z"
     },
     {
       "title": "Marketing Operations Manager (tvScientific)",
@@ -20,28 +20,119 @@
       "location": "San Francisco, CA, US; New York, NY, US",
       "level": "entry",
       "fit_score": 68,
-      "why_fit": "Operations and marketing GTM work; NYC/SF flexibility; data-driven role in media/tech intersection.",
+      "why_fit": "Operations and GTM adjacent; data-driven marketing role; flexible location options align with preferences.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8130614",
       "source": "Pinterest Careers",
       "posted_date": "2026-12-23",
       "id": "marketingoperationsmanagertvscientific|pinterest",
-      "fetched_at": "2026-12-26T19:14:23.986Z"
-    },
-    {
-      "title": "Industry Manager, Mid-Market, Germany (Leadership)",
-      "company": "Pinterest",
-      "location": "Dublin, IE",
-      "level": "entry",
-      "fit_score": 55,
-      "why_fit": "GTM and partnerships work; growth-oriented; culture-forward brand; location less ideal but opportunity exists.",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510433",
-      "source": "Pinterest Careers",
-      "posted_date": "2026-12-25",
-      "id": "industrymanagermidmarketgermanyleadership|pinterest",
-      "fetched_at": "2026-12-26T19:14:23.986Z"
+      "fetched_at": "2026-12-27T19:20:00.026Z"
     }
   ],
   "discovery": [
+    {
+      "title": "Relentlessly Curious Payments Operations Specialist",
+      "company": "YNAB",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 72,
+      "why_fit": "Established remote-first fintech with strong culture; operations role matches analyst/business skillset.",
+      "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+      "source": "Remotive",
+      "posted_date": null,
+      "id": "relentlesslycuriouspaymentsoperationsspecialist|ynab",
+      "fetched_at": "2026-12-27T19:20:00.026Z"
+    },
+    {
+      "title": "Analyst - FRENCH speaking",
+      "company": "Cision",
+      "location": "UK",
+      "level": "entry",
+      "fit_score": 65,
+      "why_fit": "Media/communications analytics at established company; aligns with GTM and market research interests.",
+      "url": "https://jobicy.com/jobs/172145-analyst-french-speaking-2",
+      "source": "Jobicy",
+      "posted_date": "2026-12-27",
+      "id": "analystfrenchspeaking|cision",
+      "fetched_at": "2026-12-27T19:20:00.026Z"
+    },
+    {
+      "title": "Advancement Data and Reporting Analyst",
+      "company": "World Relief",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 64,
+      "why_fit": "Data analytics and reporting; nonprofit with mission-driven culture and remote flexibility.",
+      "url": "https://jobicy.com/jobs/172098-advancement-data-and-reporting-analyst-2025960",
+      "source": "Jobicy",
+      "posted_date": "2026-12-27",
+      "id": "advancementdataandreportinganalyst|worldrelief",
+      "fetched_at": "2026-12-27T19:20:00.026Z"
+    },
+    {
+      "title": "Business Analyst (Mexico Based) - Global Services Company",
+      "company": "Truelogic",
+      "location": "Mexico",
+      "level": "entry",
+      "fit_score": 62,
+      "why_fit": "Business analysis role; global services company with established remote culture and flexibility.",
+      "url": "https://jobicy.com/jobs/172055-business-analyst-mexico-based-global-services-company-2",
+      "source": "Jobicy",
+      "posted_date": "2026-12-27",
+      "id": "businessanalystmexicobasedglobalservicescompany|truelogic",
+      "fetched_at": "2026-12-27T19:20:00.026Z"
+    },
+    {
+      "title": "Technical Solution Analyst",
+      "company": "GridUnity",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 58,
+      "why_fit": "Technical analyst role; clean energy focus aligns with values-driven work preference.",
+      "url": "https://jobicy.com/jobs/172011-technical-solution-analyst",
+      "source": "Jobicy",
+      "posted_date": "2026-12-26",
+      "id": "technicalsolutionanalyst|gridunity",
+      "fetched_at": "2026-12-27T19:20:00.026Z"
+    },
+    {
+      "title": "Financial Analyst",
+      "company": "CertiK",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 55,
+      "why_fit": "Analytics at crypto/security company; aligns with AI/tech interest and analytical background.",
+      "url": "https://jobicy.com/jobs/171810-financial-analyst-4",
+      "source": "Jobicy",
+      "posted_date": "2026-12-26",
+      "id": "financialanalyst|certik",
+      "fetched_at": "2026-12-27T19:20:00.026Z"
+    },
+    {
+      "title": "Business Development Manager, Field Service",
+      "company": "Geotab",
+      "location": "Canada",
+      "level": "mid",
+      "fit_score": 54,
+      "why_fit": "GTM and business development at established IoT company; aligns with growth/partnerships interests.",
+      "url": "https://jobicy.com/jobs/172180-business-development-manager-field-service",
+      "source": "Jobicy",
+      "posted_date": "2026-12-27",
+      "id": "businessdevelopmentmanagerfieldservice|geotab",
+      "fetched_at": "2026-12-27T19:20:00.026Z"
+    },
+    {
+      "title": "Business Travel Consultant - English - Remote Portugal",
+      "company": "TripActions",
+      "location": "Portugal",
+      "level": "entry",
+      "fit_score": 52,
+      "why_fit": "Remote role at travel tech company; operations and customer-facing work aligns with GTM skillset.",
+      "url": "https://jobicy.com/jobs/172166-business-travel-consultant-english-remote-portugal-2",
+      "source": "Jobicy",
+      "posted_date": "2026-12-27",
+      "id": "businesstravelconsultantenglishremoteportugal|tripactions",
+      "fetched_at": "2026-12-27T19:20:00.026Z"
+    },
     {
       "title": "Billing Operations Analyst 1",
       "company": "Twilio",
@@ -105,32 +196,6 @@
       "source": "Jobicy",
       "posted_date": "2026-12-25",
       "id": "cloudfinancialanalystfinops|acquiainc",
-      "fetched_at": "2026-12-26T19:14:23.986Z"
-    },
-    {
-      "title": "Relentlessly Curious Payments Operations Specialist",
-      "company": "YNAB",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 61,
-      "why_fit": "Entry-level operations at culture-forward fintech; established remote-first company.",
-      "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
-      "source": "Remotive",
-      "posted_date": null,
-      "id": "relentlesslycuriouspaymentsoperationsspecialist|ynab",
-      "fetched_at": "2026-12-26T19:14:23.986Z"
-    },
-    {
-      "title": "Financial Analyst",
-      "company": "CertiK",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 58,
-      "why_fit": "Entry-level analyst in fintech/blockchain; analytics skills match; remote-friendly.",
-      "url": "https://jobicy.com/jobs/171810-financial-analyst-4",
-      "source": "Jobicy",
-      "posted_date": "2026-12-26",
-      "id": "financialanalyst|certik",
       "fetched_at": "2026-12-26T19:14:23.986Z"
     },
     {
@@ -444,58 +509,6 @@
       "posted_date": "2026-12-22",
       "id": "complianceanalyst|clipboard",
       "fetched_at": "2026-12-22T20:38:10.494Z"
-    },
-    {
-      "title": "People AI Operations Specialist",
-      "company": "Deepgram",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 72,
-      "why_fit": "AI-adjacent operations role; established remote company; matches tech + operations interests.",
-      "url": "https://jobicy.com/jobs/170293-people-ai-operations-specialist",
-      "source": "Jobicy",
-      "posted_date": "2026-12-21",
-      "id": "peopleaioperationsspecialist|deepgram",
-      "fetched_at": "2026-12-21T22:18:37.106Z"
-    },
-    {
-      "title": "Program Coordinator",
-      "company": "Rain",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 68,
-      "why_fit": "Entry-level coordinator role; potential culture/media alignment; remote opportunity.",
-      "url": "https://jobicy.com/jobs/170291-program-coordinator",
-      "source": "Jobicy",
-      "posted_date": "2026-12-21",
-      "id": "programcoordinator|rain",
-      "fetched_at": "2026-12-21T22:18:37.106Z"
-    },
-    {
-      "title": "Business Application Specialist (Customer Success & Support)",
-      "company": "Pleo",
-      "location": "Portugal, Spain",
-      "level": "entry",
-      "fit_score": 65,
-      "why_fit": "Operations/CS role at established fintech; potential remote flexibility; business analytics adjacent.",
-      "url": "https://jobicy.com/jobs/170253-business-application-specialist-customer-success-support",
-      "source": "Jobicy",
-      "posted_date": "2026-12-21",
-      "id": "businessapplicationspecialistcustomersuccesssupport|pleo",
-      "fetched_at": "2026-12-21T22:18:37.106Z"
-    },
-    {
-      "title": "B2B Marketing Manager (DACH)",
-      "company": "Ajax Systems",
-      "location": "Germany",
-      "level": "entry",
-      "fit_score": 58,
-      "why_fit": "GTM/marketing role at established company; entry-level positioning; remote potential.",
-      "url": "https://jobicy.com/jobs/170256-b2b-marketing-manager-dach",
-      "source": "Jobicy",
-      "posted_date": "2026-12-21",
-      "id": "b2bmarketingmanagerdach|ajaxsystems",
-      "fetched_at": "2026-12-21T22:18:37.106Z"
     }
   ]
 }
