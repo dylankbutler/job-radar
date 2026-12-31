@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T23:33:12.720Z",
+  "lastUpdated": "2026-12-31T21:08:39.532Z",
   "companies": [
     {
       "title": "CAO Transformation Program Manager",
@@ -7,12 +7,12 @@
       "location": "Remote, US",
       "level": "entry",
       "fit_score": 72,
-      "why_fit": "Program management aligns with operations/project management interests; remote-first; culture-forward platform.",
+      "why_fit": "Program management aligns with project/operations interests; remote-first; culture-forward platform; cross-functional coordination experience building.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8444348",
       "source": "Pinterest Careers",
       "posted_date": "2026-12-18",
       "id": "caotransformationprogrammanager|pinterest",
-      "fetched_at": "2026-12-30T23:33:12.720Z"
+      "fetched_at": "2026-12-31T21:08:39.532Z"
     },
     {
       "title": "Marketing Operations Manager (tvScientific)",
@@ -20,15 +20,171 @@
       "location": "San Francisco, CA, US; New York, NY, US",
       "level": "entry",
       "fit_score": 68,
-      "why_fit": "Operations and marketing analytics blend; San Francisco/NYC locations; media/tech intersection relevant.",
+      "why_fit": "Operations and marketing blend; data-driven analytics role; media/tech intersection; flexible location across candidate's preferred cities.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8130614",
       "source": "Pinterest Careers",
       "posted_date": "2026-12-23",
       "id": "marketingoperationsmanagertvscientific|pinterest",
-      "fetched_at": "2026-12-30T23:33:12.720Z"
+      "fetched_at": "2026-12-31T21:08:39.532Z"
+    },
+    {
+      "title": "Client Account Manager II, Travel",
+      "company": "Pinterest",
+      "location": "San Francisco, CA, US; Seattle, WA, US",
+      "level": "mid",
+      "fit_score": 55,
+      "why_fit": "GTM/partnerships adjacent; culture/lifestyle brand alignment; flexible West Coast locations; operations and client strategy intersection.",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399210",
+      "source": "Pinterest Careers",
+      "posted_date": "2026-12-18",
+      "id": "clientaccountmanageriitravel|pinterest",
+      "fetched_at": "2026-12-31T21:08:39.532Z"
     }
   ],
   "discovery": [
+    {
+      "title": "Marketing Analyst",
+      "company": "FloatMe",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 82,
+      "why_fit": "Direct analytics role with marketing focus; established fintech with remote flexibility and work-life balance culture.",
+      "url": "https://jobicy.com/jobs/173416-marketing-analyst",
+      "source": "Jobicy",
+      "posted_date": "2026-12-30",
+      "id": "marketinganalyst|floatme",
+      "fetched_at": "2026-12-31T21:08:39.532Z"
+    },
+    {
+      "title": "Fraud Analyst",
+      "company": "Pleo",
+      "location": "Denmark, Portugal, Spain, UK",
+      "level": "entry",
+      "fit_score": 75,
+      "why_fit": "Data-driven analyst role at established remote-first company; aligns with analytical background and operations interest.",
+      "url": "https://jobicy.com/jobs/173494-fraud-analyst",
+      "source": "Jobicy",
+      "posted_date": "2026-12-30",
+      "id": "fraudanalyst|pleo",
+      "fetched_at": "2026-12-31T21:08:39.532Z"
+    },
+    {
+      "title": "Organic Growth Manager, SEO & AEO",
+      "company": "YipitData",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 74,
+      "why_fit": "Growth-focused role combining analytics and marketing; data-driven culture at established, well-funded company.",
+      "url": "https://jobicy.com/jobs/173460-organic-growth-manager-seo-aeo-2",
+      "source": "Jobicy",
+      "posted_date": "2026-12-30",
+      "id": "organicgrowthmanagerseoaeo|yipitdata",
+      "fetched_at": "2026-12-31T21:08:39.532Z"
+    },
+    {
+      "title": "Product Manager",
+      "company": "Afresh",
+      "location": "USA",
+      "level": "mid",
+      "fit_score": 73,
+      "why_fit": "Product role combining strategy and analytics; established sustainability-focused company with strong culture and remote options.",
+      "url": "https://jobicy.com/jobs/173957-product-manager-4",
+      "source": "Jobicy",
+      "posted_date": "2026-12-31",
+      "id": "productmanager|afresh",
+      "fetched_at": "2026-12-31T21:08:39.532Z"
+    },
+    {
+      "title": "Product Manager",
+      "company": "Sapio Sciences",
+      "location": "USA",
+      "level": "mid",
+      "fit_score": 71,
+      "why_fit": "Product role at established biotech; aligns with product/UX background and decision-making interest.",
+      "url": "https://jobicy.com/jobs/173888-product-manager",
+      "source": "Jobicy",
+      "posted_date": "2026-12-31",
+      "id": "productmanager|sapiosciences",
+      "fetched_at": "2026-12-31T21:08:39.532Z"
+    },
+    {
+      "title": "Relentlessly Curious Payments Operations Specialist",
+      "company": "YNAB",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 70,
+      "why_fit": "Operations role at culture-forward fintech; emphasizes curiosity and learning; established remote-first company with strong values.",
+      "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+      "source": "Remotive",
+      "posted_date": null,
+      "id": "relentlesslycuriouspaymentsoperationsspecialist|ynab",
+      "fetched_at": "2026-12-31T21:08:39.532Z"
+    },
+    {
+      "title": "Product Manager, Measurement Experience",
+      "company": "Vantage",
+      "location": "Canada",
+      "level": "mid",
+      "fit_score": 67,
+      "why_fit": "Product role with analytics focus; established cloud-native company with data-driven culture.",
+      "url": "https://jobicy.com/jobs/173797-product-manager-measurement-experience-2",
+      "source": "Jobicy",
+      "posted_date": "2026-12-31",
+      "id": "productmanagermeasurementexperience|vantage",
+      "fetched_at": "2026-12-31T21:08:39.532Z"
+    },
+    {
+      "title": "Product Manager - Hexa AI",
+      "company": "Tenable",
+      "location": "USA",
+      "level": "mid",
+      "fit_score": 66,
+      "why_fit": "AI-focused product role at established cybersecurity leader; aligns with LLM evaluation background and tech interest.",
+      "url": "https://jobicy.com/jobs/173793-product-manager-hexa-ai",
+      "source": "Jobicy",
+      "posted_date": "2026-12-31",
+      "id": "productmanagerhexaai|tenable",
+      "fetched_at": "2026-12-31T21:08:39.532Z"
+    },
+    {
+      "title": "Snr. Commissions Analyst",
+      "company": "KnowBe4, Inc.",
+      "location": "USA",
+      "level": "mid",
+      "fit_score": 62,
+      "why_fit": "Analytics-driven operations role; established cybersecurity company with solid remote culture and stability.",
+      "url": "https://jobicy.com/jobs/173678-snr-commissions-analyst",
+      "source": "Jobicy",
+      "posted_date": "2026-12-31",
+      "id": "snrcommissionsanalyst|knowbe4inc",
+      "fetched_at": "2026-12-31T21:08:39.532Z"
+    },
+    {
+      "title": "Field Marketing Manager",
+      "company": "HighlightTA",
+      "location": "Canada",
+      "level": "entry",
+      "fit_score": 60,
+      "why_fit": "GTM and marketing role with analytics components; entry-level with remote flexibility.",
+      "url": "https://jobicy.com/jobs/173579-field-marketing-manager",
+      "source": "Jobicy",
+      "posted_date": "2026-12-30",
+      "id": "fieldmarketingmanager|highlightta",
+      "fetched_at": "2026-12-31T21:08:39.532Z"
+    },
+    {
+      "title": "Construction Schedule Analyst",
+      "company": "Doxel",
+      "location": "APAC",
+      "level": "entry",
+      "fit_score": 58,
+      "why_fit": "Data analytics role in emerging AI/tech space; established company with data-driven approach.",
+      "url": "https://jobicy.com/jobs/173798-construction-schedule-analyst",
+      "source": "Jobicy",
+      "posted_date": "2026-12-31",
+      "id": "constructionscheduleanalyst|doxel",
+      "fetched_at": "2026-12-31T21:08:39.532Z"
+    },
     {
       "title": "Insights Associate - Retail",
       "company": "YipitData",
@@ -53,32 +209,6 @@
       "source": "Jobicy",
       "posted_date": "2026-12-30",
       "id": "associatedemandgenerationmanager|yipitdata",
-      "fetched_at": "2026-12-30T23:33:12.720Z"
-    },
-    {
-      "title": "Marketing Analyst",
-      "company": "FloatMe",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 75,
-      "why_fit": "Analytics-focused marketing role, remote, entry-level, aligns with data science and marketing interests.",
-      "url": "https://jobicy.com/jobs/173416-marketing-analyst",
-      "source": "Jobicy",
-      "posted_date": "2026-12-30",
-      "id": "marketinganalyst|floatme",
-      "fetched_at": "2026-12-30T23:33:12.720Z"
-    },
-    {
-      "title": "Fraud Analyst",
-      "company": "Pleo",
-      "location": "Denmark, Portugal, Spain, UK",
-      "level": "entry",
-      "fit_score": 72,
-      "why_fit": "Data-driven analyst role at established fintech, remote-flexible Europe, operational analytics focus.",
-      "url": "https://jobicy.com/jobs/173494-fraud-analyst",
-      "source": "Jobicy",
-      "posted_date": "2026-12-30",
-      "id": "fraudanalyst|pleo",
       "fetched_at": "2026-12-30T23:33:12.720Z"
     },
     {
@@ -121,19 +251,6 @@
       "fetched_at": "2026-12-30T23:33:12.720Z"
     },
     {
-      "title": "Organic Growth Manager, SEO & AEO",
-      "company": "YipitData",
-      "location": "USA",
-      "level": "mid",
-      "fit_score": 64,
-      "why_fit": "Growth/GTM role at established remote company, matches interests though SEO focus less technical.",
-      "url": "https://jobicy.com/jobs/173460-organic-growth-manager-seo-aeo-2",
-      "source": "Jobicy",
-      "posted_date": "2026-12-30",
-      "id": "organicgrowthmanagerseoaeo|yipitdata",
-      "fetched_at": "2026-12-30T23:33:12.720Z"
-    },
-    {
       "title": "Mid-Market Solutions Consultant",
       "company": "Five9",
       "location": "UK",
@@ -146,19 +263,6 @@
       "posted_date": "2026-12-30",
       "id": "midmarketsolutionsconsultant|five9",
       "fetched_at": "2026-12-30T23:33:12.720Z"
-    },
-    {
-      "title": "Relentlessly Curious Payments Operations Specialist",
-      "company": "YNAB",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 72,
-      "why_fit": "Operations + analytics skills match; YNAB has strong culture; remote-first; established company.",
-      "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
-      "source": "Remotive",
-      "posted_date": null,
-      "id": "relentlesslycuriouspaymentsoperationsspecialist|ynab",
-      "fetched_at": "2026-12-29T21:40:15.669Z"
     },
     {
       "title": "Growth Marketing Manager",
@@ -471,71 +575,6 @@
       "posted_date": "2026-12-27",
       "id": "businesstravelconsultantenglishremoteportugal|tripactions",
       "fetched_at": "2026-12-27T19:20:00.026Z"
-    },
-    {
-      "title": "Billing Operations Analyst 1",
-      "company": "Twilio",
-      "location": "Mexico",
-      "level": "entry",
-      "fit_score": 72,
-      "why_fit": "Entry-level operations role at established remote-first company; aligns with operations interest.",
-      "url": "https://jobicy.com/jobs/171696-billing-operations-analyst-1-2",
-      "source": "Jobicy",
-      "posted_date": "2026-12-26",
-      "id": "billingoperationsanalyst1|twilio",
-      "fetched_at": "2026-12-26T19:14:23.986Z"
-    },
-    {
-      "title": "Collections Analyst I",
-      "company": "Samsara",
-      "location": "Mexico",
-      "level": "entry",
-      "fit_score": 68,
-      "why_fit": "Entry-level analyst role at established company; operations/data focus matches background.",
-      "url": "https://jobicy.com/jobs/171694-collections-analyst-i-2",
-      "source": "Jobicy",
-      "posted_date": "2026-12-26",
-      "id": "collectionsanalysti|samsara",
-      "fetched_at": "2026-12-26T19:14:23.986Z"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "MKS2 Technologies",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 65,
-      "why_fit": "Entry-level data analyst role matching core skills; remote-eligible established company.",
-      "url": "https://jobicy.com/jobs/171652-data-analyst-6",
-      "source": "Jobicy",
-      "posted_date": "2026-12-25",
-      "id": "dataanalyst|mks2technologies",
-      "fetched_at": "2026-12-26T19:14:23.986Z"
-    },
-    {
-      "title": "Data Analyst / Scrum Master",
-      "company": "MKS2 Technologies",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 64,
-      "why_fit": "Entry-level hybrid data/project role; operations and analytics blend matches interests.",
-      "url": "https://jobicy.com/jobs/171657-data-analyst-scrum-master",
-      "source": "Jobicy",
-      "posted_date": "2026-12-25",
-      "id": "dataanalystscrummaster|mks2technologies",
-      "fetched_at": "2026-12-26T19:14:23.986Z"
-    },
-    {
-      "title": "Cloud Financial Analyst (FinOps)",
-      "company": "Acquia, Inc.",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 62,
-      "why_fit": "Entry-mid analyst role at established company; data analytics and operations focus.",
-      "url": "https://jobicy.com/jobs/171598-cloud-financial-analyst-finops",
-      "source": "Jobicy",
-      "posted_date": "2026-12-25",
-      "id": "cloudfinancialanalystfinops|acquiainc",
-      "fetched_at": "2026-12-26T19:14:23.986Z"
     }
   ]
 }
