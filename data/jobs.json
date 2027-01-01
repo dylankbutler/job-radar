@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T21:08:39.532Z",
+  "lastUpdated": "2027-01-01T21:31:21.188Z",
   "companies": [
     {
       "title": "CAO Transformation Program Manager",
@@ -7,12 +7,12 @@
       "location": "Remote, US",
       "level": "entry",
       "fit_score": 72,
-      "why_fit": "Program management aligns with project/operations interests; remote-first; culture-forward platform; cross-functional coordination experience building.",
+      "why_fit": "Program management aligns with project/operations interests; remote-first; culture-forward company fits values.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8444348",
-      "source": "Pinterest Careers",
+      "source": "Pinterest Greenhouse",
       "posted_date": "2026-12-18",
       "id": "caotransformationprogrammanager|pinterest",
-      "fetched_at": "2026-12-31T21:08:39.532Z"
+      "fetched_at": "2027-01-01T21:31:21.188Z"
     },
     {
       "title": "Marketing Operations Manager (tvScientific)",
@@ -20,28 +20,132 @@
       "location": "San Francisco, CA, US; New York, NY, US",
       "level": "entry",
       "fit_score": 68,
-      "why_fit": "Operations and marketing blend; data-driven analytics role; media/tech intersection; flexible location across candidate's preferred cities.",
+      "why_fit": "Operations + marketing analytics blend; NYC/SF location options; media/tech intersection at Pinterest.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8130614",
-      "source": "Pinterest Careers",
+      "source": "Pinterest Greenhouse",
       "posted_date": "2026-12-23",
       "id": "marketingoperationsmanagertvscientific|pinterest",
-      "fetched_at": "2026-12-31T21:08:39.532Z"
+      "fetched_at": "2027-01-01T21:31:21.188Z"
     },
     {
       "title": "Client Account Manager II, Travel",
       "company": "Pinterest",
       "location": "San Francisco, CA, US; Seattle, WA, US",
       "level": "mid",
-      "fit_score": 55,
-      "why_fit": "GTM/partnerships adjacent; culture/lifestyle brand alignment; flexible West Coast locations; operations and client strategy intersection.",
+      "fit_score": 58,
+      "why_fit": "GTM/partnerships adjacent; SF location; culture brand (travel); 0-2 years experience may be tight fit.",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399210",
-      "source": "Pinterest Careers",
+      "source": "Pinterest Greenhouse",
       "posted_date": "2026-12-18",
       "id": "clientaccountmanageriitravel|pinterest",
-      "fetched_at": "2026-12-31T21:08:39.532Z"
+      "fetched_at": "2027-01-01T21:31:21.188Z"
     }
   ],
   "discovery": [
+    {
+      "title": "Product Manager",
+      "company": "Limbic",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 78,
+      "why_fit": "Product role at established company; aligns with product/UX background and career interests.",
+      "url": "https://jobicy.com/jobs/174339-product-manager-6",
+      "source": "Jobicy",
+      "posted_date": "2027-01-01",
+      "id": "productmanager|limbic",
+      "fetched_at": "2027-01-01T21:31:21.188Z"
+    },
+    {
+      "title": "Product Manager",
+      "company": "hims & hers",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 72,
+      "why_fit": "Product manager role at scaled remote company; fits product background and career trajectory.",
+      "url": "https://jobicy.com/jobs/174362-product-manager-8",
+      "source": "Jobicy",
+      "posted_date": "2027-01-01",
+      "id": "productmanager|himshers",
+      "fetched_at": "2027-01-01T21:31:21.188Z"
+    },
+    {
+      "title": "Product Manager",
+      "company": "Solace",
+      "location": "USA",
+      "level": "mid",
+      "fit_score": 68,
+      "why_fit": "Product role at established infrastructure company; aligns with product background and interests.",
+      "url": "https://jobicy.com/jobs/174353-product-manager-7",
+      "source": "Jobicy",
+      "posted_date": "2027-01-01",
+      "id": "productmanager|solace",
+      "fetched_at": "2027-01-01T21:31:21.188Z"
+    },
+    {
+      "title": "Relentlessly Curious Payments Operations Specialist",
+      "company": "YNAB",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 65,
+      "why_fit": "Operations/analytics role at established remote-first fintech; fits ops and data analytics skills.",
+      "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+      "source": "Remotive",
+      "posted_date": null,
+      "id": "relentlesslycuriouspaymentsoperationsspecialist|ynab",
+      "fetched_at": "2027-01-01T21:31:21.188Z"
+    },
+    {
+      "title": "SaaS Business Development Representative",
+      "company": "Buynomics",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 58,
+      "why_fit": "BDR/GTM role at SaaS company; fits GTM and business development career interests.",
+      "url": "https://jobicy.com/jobs/174357-saas-business-development-representative-m-f-d",
+      "source": "Jobicy",
+      "posted_date": "2027-01-01",
+      "id": "saasbusinessdevelopmentrepresentative|buynomics",
+      "fetched_at": "2027-01-01T21:31:21.188Z"
+    },
+    {
+      "title": "Business Development Representative (BDR/SDR), Automotive",
+      "company": "Conversica",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 55,
+      "why_fit": "BDR role at established remote company; fits GTM and business development interests.",
+      "url": "https://jobicy.com/jobs/174234-business-development-representative-bdr-sdr-automotive-2",
+      "source": "Jobicy",
+      "posted_date": "2027-01-01",
+      "id": "businessdevelopmentrepresentativebdrsdrautomotive|conversica",
+      "fetched_at": "2027-01-01T21:31:21.188Z"
+    },
+    {
+      "title": "Summer Internship: Business Intelligence & Data Analytics",
+      "company": "Cologix, Inc.",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 54,
+      "why_fit": "Data analytics internship; leverages SQL/Python skills but internship-level may be below target.",
+      "url": "https://jobicy.com/jobs/174267-summer-internship-business-intelligence-data-analytics",
+      "source": "Jobicy",
+      "posted_date": "2027-01-01",
+      "id": "summerinternshipbusinessintelligencedataanalytics|cologixinc",
+      "fetched_at": "2027-01-01T21:31:21.188Z"
+    },
+    {
+      "title": "Content Marketing Writer (Contract)",
+      "company": "Intro",
+      "location": "USA",
+      "level": "entry",
+      "fit_score": 48,
+      "why_fit": "Marketing/GTM role; fits marketing interests but contract-only and limited alignment.",
+      "url": "https://jobicy.com/jobs/174244-content-marketing-writer-contract",
+      "source": "Jobicy",
+      "posted_date": "2027-01-01",
+      "id": "contentmarketingwritercontract|intro",
+      "fetched_at": "2027-01-01T21:31:21.188Z"
+    },
     {
       "title": "Marketing Analyst",
       "company": "FloatMe",
@@ -105,19 +209,6 @@
       "source": "Jobicy",
       "posted_date": "2026-12-31",
       "id": "productmanager|sapiosciences",
-      "fetched_at": "2026-12-31T21:08:39.532Z"
-    },
-    {
-      "title": "Relentlessly Curious Payments Operations Specialist",
-      "company": "YNAB",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 70,
-      "why_fit": "Operations role at culture-forward fintech; emphasizes curiosity and learning; established remote-first company with strong values.",
-      "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
-      "source": "Remotive",
-      "posted_date": null,
-      "id": "relentlesslycuriouspaymentsoperationsspecialist|ynab",
       "fetched_at": "2026-12-31T21:08:39.532Z"
     },
     {
@@ -484,97 +575,6 @@
       "posted_date": "2026-12-28",
       "id": "binanceacceleratorprogramgrowthmarketingvietnam|binance",
       "fetched_at": "2026-12-29T00:00:19.634Z"
-    },
-    {
-      "title": "Analyst - FRENCH speaking",
-      "company": "Cision",
-      "location": "UK",
-      "level": "entry",
-      "fit_score": 65,
-      "why_fit": "Media/communications analytics at established company; aligns with GTM and market research interests.",
-      "url": "https://jobicy.com/jobs/172145-analyst-french-speaking-2",
-      "source": "Jobicy",
-      "posted_date": "2026-12-27",
-      "id": "analystfrenchspeaking|cision",
-      "fetched_at": "2026-12-27T19:20:00.026Z"
-    },
-    {
-      "title": "Advancement Data and Reporting Analyst",
-      "company": "World Relief",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 64,
-      "why_fit": "Data analytics and reporting; nonprofit with mission-driven culture and remote flexibility.",
-      "url": "https://jobicy.com/jobs/172098-advancement-data-and-reporting-analyst-2025960",
-      "source": "Jobicy",
-      "posted_date": "2026-12-27",
-      "id": "advancementdataandreportinganalyst|worldrelief",
-      "fetched_at": "2026-12-27T19:20:00.026Z"
-    },
-    {
-      "title": "Business Analyst (Mexico Based) - Global Services Company",
-      "company": "Truelogic",
-      "location": "Mexico",
-      "level": "entry",
-      "fit_score": 62,
-      "why_fit": "Business analysis role; global services company with established remote culture and flexibility.",
-      "url": "https://jobicy.com/jobs/172055-business-analyst-mexico-based-global-services-company-2",
-      "source": "Jobicy",
-      "posted_date": "2026-12-27",
-      "id": "businessanalystmexicobasedglobalservicescompany|truelogic",
-      "fetched_at": "2026-12-27T19:20:00.026Z"
-    },
-    {
-      "title": "Technical Solution Analyst",
-      "company": "GridUnity",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 58,
-      "why_fit": "Technical analyst role; clean energy focus aligns with values-driven work preference.",
-      "url": "https://jobicy.com/jobs/172011-technical-solution-analyst",
-      "source": "Jobicy",
-      "posted_date": "2026-12-26",
-      "id": "technicalsolutionanalyst|gridunity",
-      "fetched_at": "2026-12-27T19:20:00.026Z"
-    },
-    {
-      "title": "Financial Analyst",
-      "company": "CertiK",
-      "location": "USA",
-      "level": "entry",
-      "fit_score": 55,
-      "why_fit": "Analytics at crypto/security company; aligns with AI/tech interest and analytical background.",
-      "url": "https://jobicy.com/jobs/171810-financial-analyst-4",
-      "source": "Jobicy",
-      "posted_date": "2026-12-26",
-      "id": "financialanalyst|certik",
-      "fetched_at": "2026-12-27T19:20:00.026Z"
-    },
-    {
-      "title": "Business Development Manager, Field Service",
-      "company": "Geotab",
-      "location": "Canada",
-      "level": "mid",
-      "fit_score": 54,
-      "why_fit": "GTM and business development at established IoT company; aligns with growth/partnerships interests.",
-      "url": "https://jobicy.com/jobs/172180-business-development-manager-field-service",
-      "source": "Jobicy",
-      "posted_date": "2026-12-27",
-      "id": "businessdevelopmentmanagerfieldservice|geotab",
-      "fetched_at": "2026-12-27T19:20:00.026Z"
-    },
-    {
-      "title": "Business Travel Consultant - English - Remote Portugal",
-      "company": "TripActions",
-      "location": "Portugal",
-      "level": "entry",
-      "fit_score": 52,
-      "why_fit": "Remote role at travel tech company; operations and customer-facing work aligns with GTM skillset.",
-      "url": "https://jobicy.com/jobs/172166-business-travel-consultant-english-remote-portugal-2",
-      "source": "Jobicy",
-      "posted_date": "2026-12-27",
-      "id": "businesstravelconsultantenglishremoteportugal|tripactions",
-      "fetched_at": "2026-12-27T19:20:00.026Z"
     }
   ]
 }
